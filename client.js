@@ -64,7 +64,7 @@ window.__ModuleLoader__.load({
         '.dsh-sync-help h4{margin:0 0 10px;font-size:13px;color:var(--dsw-alias-label-primary,#17212b)}',
         '.dsh-sync-help ol{margin:0;padding-left:20px;line-height:1.9}',
         '.dsh-sync-help code{background:var(--dsw-alias-bg-code,#e5e7eb);padding:1px 6px;border-radius:4px;font-size:11px}',
-        '.dsh-sync-item.dsh-installer{padding-left:46px;border-color:var(--dsw-alias-brand-primary,#2563eb);background:linear-gradient(135deg,rgba(37,99,235,.05),rgba(124,58,237,.03));cursor:pointer}',
+        '.dsh-sync-item.dsh-installer{padding-left:46px;cursor:pointer}',
         '.dsh-sync-item.dsh-installer:hover{transform:none}',
         '.dsh-sync-dsh-platforms{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}',
         '.dsh-sync-dsh-chip{display:inline-flex;align-items:center;gap:5px;padding:3px 12px;border:1px solid var(--dsw-alias-border-l2,#e2e8f0);border-radius:8px;background:var(--dsw-alias-bg-module-sub,#f9fafb);color:var(--dsw-alias-label-secondary,#475569);font-size:12px;font-family:inherit;font-weight:500;cursor:pointer;line-height:1.6;transition:all .15s;white-space:nowrap;width:auto;box-sizing:border-box;user-select:none}',
